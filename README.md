@@ -17,6 +17,10 @@ a web dashboard.
 > the corresponding `TBD` markers in `docs/` are resolved and the relevant
 > ADR / test evidence is linked. See [`docs/decisions/`](docs/decisions/).
 
+The whole system on one page: the [plate](docs/drawings/plate.svg), a
+patent-style drawing with planned hardware dashed, and its
+[numbered key](docs/drawings/README.md).
+
 ## Safety warning
 
 This project connects a Raspberry Pi to a live desktop PC's ATX power
