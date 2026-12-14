@@ -10,6 +10,13 @@ a `v0.1.0` tag is cut — see `docs/versioning-and-releases.md`.
 
 ### Added
 
+- `docs/drawings/plate.svg`: a one-page plate in the manner of an antique
+  patent drawing, showing the host PC, the built software (configuration,
+  state machine, event bus) in solid lines, and every unbuilt hardware
+  part dashed, with a numbered key in `docs/drawings/README.md` and a link
+  from `README.md`. `AGENTS.md` and `CLAUDE.md` gain the "keep the
+  drawings current" rule (Engineering Constitution 1.57.0, ADR-0008). No
+  drawing set yet: `cad/` holds no CAD.
 - `services/src/murderbot_core/core_service.py`: the entrypoint module
   referenced by `services/systemd/murderbot-core.service`. Loads
   `hardware.yaml`/`profiles.yaml`/`logging.yaml` from a config directory
