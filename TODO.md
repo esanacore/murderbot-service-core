@@ -44,6 +44,7 @@ is canonical for hardware-phase sequencing; update both in the same change.
 
 ## Testing
 
+- [ ] Run the next hands-on device test as a guided manual trial (`constitution/TESTING.md`, "Guided Manual Trials", new in constitution 1.58.0): simulated device first where there is one, one step at a time, with a saved record the agent checks against each Pass. Start from `constitution/templates/docs/MANUAL_TRIAL.md`, and keep the raw record in a git-ignored folder.
 - [ ] Bench/integration/fault-injection test matrix in `docs/testing.md` is
       entirely unexecuted (pre-hardware-bring-up). Each row needs evidence
       recorded once Phase 1+ starts.
